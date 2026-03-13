@@ -266,6 +266,10 @@ install_tools_in_venv() {
 }
 
 echo "УСТАНОВЩИК PYTHON ${VERSION} ИЗ ИСХОДНИКОВ"
+if ! command -v apt >/dev/null 2>&1; then
+  echo "Этот скрипт рассчитан на Debian/Ubuntu/Linux Mint."
+  exit 1
+fi
 echo "ПРОВЕРЕНО НА Linux Mint 21.3 x64"
 
 echo "УСТАНОВЛЕННЫЕ ВЕРСИИ PYTHON В СИСТЕМЕ:"
